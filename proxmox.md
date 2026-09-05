@@ -208,15 +208,22 @@ cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_governors
 ## Spécifier une nouvelle valeur
 
 ```bash
-echo "schedutil" | tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor
+echo "powersave" | tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor
 ```
 
 ## Appliquer la nouvelle valeur à chaque redémarrage via Cron
 
 ```bash
 crontab -e
-@reboot echo "schedutil" | tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor >/dev/null 2>&1
 ```
+
+at the end of the file append the line
+
+```bash
+@reboot echo "powersave" | tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor >/dev/null 2>&1
+```
+
+Save and exit
 
 ***
 
