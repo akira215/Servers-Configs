@@ -4,7 +4,7 @@ Use the `app_clear` firmware to completely erase all content after the bootloade
 
 1. Stop `zigbee2mqtt`service
 
-2. Download [EFR32MG21A020F768IM32_app_clear_0_786432_8192_16384.gbl](https://github.com/Nerivec/silabs-firmware-recovery/blob/main/gbl-builds/EFR32MG21A020F768IM32_app_clear_0_786432_8192_16384.gbl) (SLZB-06M chip is EFR32MG21A020F768IM32) 
+2. Download [EFR32MG21A020F768IM32_app_clear_0_786432_8192_16384.gbl](https://github.com/Nerivec/silabs-firmware-recovery/blob/main/gbl-builds/EFR32MG21A020F768IM32_app_clear_0_786432_8192_16384.gbl) (SLZB-06M chip is EFR32MG21A020F768IM32) or the one corresponding to the radio chip [silabs-firmware-recovery/gbl-builds/](https://github.com/Nerivec/silabs-firmware-recovery/tree/main/gbl-builds)
 
 3. In SLZB Web UI Settings and **Tools → Firmware update → Flash custom firmware**, upload this file
 
